@@ -1,10 +1,10 @@
 {
-  "rev": 32,
-  "sha": "d53c6cb5deb79546",
+  "rev": 33,
+  "sha": "14e23fd9f5127d65",
   "kid": "m20260928",
-  "rel": "catalog/r32.json",
-  "catalog": "m20260928/catalog/r32.json.apx",
-  "publishedAt": "2026-12-02T22:22:06.304Z",
-  "files": 10064,
-  "bytes": 1026664886
+  "rel": "catalog/r33.json",
+  "catalog": "m20260928/catalog/r33.json.apx",
+  "publishedAt": "2026-12-07T05:09:25.661Z",
+  "files": 10655,
+  "bytes": 1161824294
 }
